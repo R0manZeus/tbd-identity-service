@@ -19,7 +19,7 @@ env:
   IMAGE_NAME: tbd-identity
   KUSTOMIZE_REPO: tbd-kustomize-repo
   KUSTOMIZE_BRANCH: main
-  KUSTOMIZE_DIR: identity/base
+  KUSTOMIZE_DIR: identity-service/base
   KUSTOMIZE_IMAGE_NAME: tbd-identity
 
 jobs:
