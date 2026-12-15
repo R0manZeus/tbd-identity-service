@@ -22,6 +22,7 @@ async def lifespan(app: FastAPI):
 app = FastAPI(title="TradedByDesign Identity & Access Service", version="1.0.0", lifespan=lifespan)
 app.include_router(identity.router, prefix="/api/v1")
 app.include_router(identity.admin_router, prefix="/api/v1")
+app.include_router(identity.internal_router, prefix="/api/v1")
 
 
 @app.get("/health/live", include_in_schema=False)
