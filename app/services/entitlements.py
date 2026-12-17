@@ -1,4 +1,4 @@
-"""Centralized plan entitlements. Keep this mapping aligned with Keycloak's plan claim mapper."""
+"""Centralized plan entitlements based on Identity database profiles."""
 
 PLAN_RANK = {"free": 0, "starter": 1, "pro": 2}
 FEATURES = {
